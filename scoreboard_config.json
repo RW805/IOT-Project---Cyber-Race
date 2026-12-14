@@ -1,0 +1,10 @@
+{
+  "host": "gateway01.eu-central-1.prod.aws.tidbcloud.com",
+  "port": 4000,
+  "database": "game_leaderboard",
+  "user": "98n71inPE4ZrbS4.root",
+  "password": "ZtFsyyRWjt9K0dB4",
+  "table": "scoreboard",
+  "ssl": true,
+  "timeout_secs": 10
+}

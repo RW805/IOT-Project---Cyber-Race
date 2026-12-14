@@ -1,0 +1,4 @@
+pygame>=2.5.0
+pymysql>=1.1.0
+certifi>=2023.0
+smbus2>=0.4.0
